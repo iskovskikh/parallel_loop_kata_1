@@ -1,0 +1,12 @@
+ERROR      2025-12-16 13:11:13 DummyProcessChecker            base_process                   start                                87  : Caught exception AttributeError("'AnsiFore' object has no attribute 'BEIGE'") while starting process [32mDummyProcess-1[0m failed.
+Traceback (most recent call last):
+  File "/home/arch/scripts/parallel_loop_kata_1/app/application/process/base_process.py", line 83, in start
+    f" [{Fore.BEIGE}{self.process_instance.pid}{Style.RESET_ALL}]"
+         ^^^^^^^^^^
+AttributeError: 'AnsiFore' object has no attribute 'BEIGE'
+ERROR      2025-12-16 13:12:46 DummyProcessChecker            base_process                   start                                87  : Caught exception AttributeError("'AnsiFore' object has no attribute 'BEIGE'") while starting process [32mDummyProcess-1[0m failed.
+Traceback (most recent call last):
+  File "/home/arch/scripts/parallel_loop_kata_1/app/application/process/base_process.py", line 83, in start
+    f" [{Fore.BEIGE}{self.process_instance.pid}{Style.RESET_ALL}]"
+         ^^^^^^^^^^
+AttributeError: 'AnsiFore' object has no attribute 'BEIGE'

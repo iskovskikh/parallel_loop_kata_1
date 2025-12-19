@@ -1,0 +1,332 @@
+INFO       2025-12-16 12:33:52 root                           logger                         init_logger                          23  : Init logger
+DEBUG      2025-12-16 12:33:52 settings.config                config                         print_config_job                     49  : {'log': {'console_format': '%(levelname) -10s %(asctime)s %(name) -30s '
+DEBUG      2025-12-16 12:33:52 settings.config                config                         print_config_job                     49  :                            '%(module) -30s %(funcName) -35s %(lineno) -5d: '
+DEBUG      2025-12-16 12:33:52 settings.config                config                         print_config_job                     49  :                            '%(message)s',
+DEBUG      2025-12-16 12:33:52 settings.config                config                         print_config_job                     49  :          'file_format': '%(levelname) -10s %(asctime)s %(name) -30s %(module) '
+DEBUG      2025-12-16 12:33:52 settings.config                config                         print_config_job                     49  :                         '-30s %(funcName) -35s %(lineno) -5d: %(message)s',
+DEBUG      2025-12-16 12:33:52 settings.config                config                         print_config_job                     49  :          'logger_config_path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/config/logger_config.yaml'),
+DEBUG      2025-12-16 12:33:52 settings.config                config                         print_config_job                     49  :          'path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/logs')}}
+INFO       2025-12-16 12:35:22 root logger init_logger 23: Init logger
+DEBUG      2025-12-16 12:35:22 settings.config config print_config_job 49: {'log': {'console_format': '%(levelname) -10s %(asctime)s %(name)s %(module)s '
+DEBUG      2025-12-16 12:35:22 settings.config config print_config_job 49:                            '%(funcName)s %(lineno)s: %(message)s',
+DEBUG      2025-12-16 12:35:22 settings.config config print_config_job 49:          'file_format': '%(levelname) -10s %(asctime)s %(name)s %(module)s '
+DEBUG      2025-12-16 12:35:22 settings.config config print_config_job 49:                         '%(funcName)s %(lineno)s: %(message)s',
+DEBUG      2025-12-16 12:35:22 settings.config config print_config_job 49:          'logger_config_path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/config/logger_config.yaml'),
+DEBUG      2025-12-16 12:35:22 settings.config config print_config_job 49:          'path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/logs')}}
+INFO       2025-12-16 12:35:42 root logger init_logger(23): Init logger
+DEBUG      2025-12-16 12:35:42 settings.config config print_config_job(49): {'log': {'console_format': '%(levelname) -10s %(asctime)s %(name)s %(module)s '
+DEBUG      2025-12-16 12:35:42 settings.config config print_config_job(49):                            '%(funcName)s(%(lineno)s): %(message)s',
+DEBUG      2025-12-16 12:35:42 settings.config config print_config_job(49):          'file_format': '%(levelname) -10s %(asctime)s %(name)s %(module)s '
+DEBUG      2025-12-16 12:35:42 settings.config config print_config_job(49):                         '%(funcName)s(%(lineno)s): %(message)s',
+DEBUG      2025-12-16 12:35:42 settings.config config print_config_job(49):          'logger_config_path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/config/logger_config.yaml'),
+DEBUG      2025-12-16 12:35:42 settings.config config print_config_job(49):          'path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/logs')}}
+INFO       2025-12-16 12:35:52 root logger init_logger:23: Init logger
+DEBUG      2025-12-16 12:35:52 settings.config config print_config_job:49: {'log': {'console_format': '%(levelname) -10s %(asctime)s %(name)s %(module)s '
+DEBUG      2025-12-16 12:35:52 settings.config config print_config_job:49:                            '%(funcName)s:%(lineno)s: %(message)s',
+DEBUG      2025-12-16 12:35:52 settings.config config print_config_job:49:          'file_format': '%(levelname) -10s %(asctime)s %(name)s %(module)s '
+DEBUG      2025-12-16 12:35:52 settings.config config print_config_job:49:                         '%(funcName)s:%(lineno)s: %(message)s',
+DEBUG      2025-12-16 12:35:52 settings.config config print_config_job:49:          'logger_config_path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/config/logger_config.yaml'),
+DEBUG      2025-12-16 12:35:52 settings.config config print_config_job:49:          'path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/logs')}}
+INFO       2025-12-16 12:36:43 root logger init_logger:23: Init logger
+DEBUG      2025-12-16 12:36:43 settings.config config print_config_job:49: {'log': {'console_format': '%(levelname) -10s %(asctime)s %(name)s %(module)s '
+DEBUG      2025-12-16 12:36:43 settings.config config print_config_job:49:                            '%(funcName)s:%(lineno)s: %(message)s',
+DEBUG      2025-12-16 12:36:43 settings.config config print_config_job:49:          'file_format': '%(levelname) -10s %(asctime)s %(name)s %(module)s '
+DEBUG      2025-12-16 12:36:43 settings.config config print_config_job:49:                         '%(funcName)s:%(lineno)s: %(message)s',
+DEBUG      2025-12-16 12:36:43 settings.config config print_config_job:49:          'logger_config_path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/config/logger_config.yaml'),
+DEBUG      2025-12-16 12:36:43 settings.config config print_config_job:49:          'path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/logs')}}
+INFO       2025-12-16 12:36:43 __main__ app main:9: Hello from parallel-loop-kata-1!
+INFO       2025-12-16 12:37:03 root                           logger                         init_logger                          23  : Init logger
+DEBUG      2025-12-16 12:37:03 settings.config                config                         print_config_job                     49  : {'log': {'console_format': '%(levelname) -10s %(asctime)s %(name) -30s '
+DEBUG      2025-12-16 12:37:03 settings.config                config                         print_config_job                     49  :                            '%(module) -30s %(funcName) -35s %(lineno) -5d: '
+DEBUG      2025-12-16 12:37:03 settings.config                config                         print_config_job                     49  :                            '%(message)s',
+DEBUG      2025-12-16 12:37:03 settings.config                config                         print_config_job                     49  :          'file_format': '%(levelname) -10s %(asctime)s %(name) -30s %(module) '
+DEBUG      2025-12-16 12:37:03 settings.config                config                         print_config_job                     49  :                         '-30s %(funcName) -35s %(lineno) -5d: %(message)s',
+DEBUG      2025-12-16 12:37:03 settings.config                config                         print_config_job                     49  :          'logger_config_path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/config/logger_config.yaml'),
+DEBUG      2025-12-16 12:37:03 settings.config                config                         print_config_job                     49  :          'path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/logs')}}
+INFO       2025-12-16 12:37:03 __main__                       app                            main                                 9   : Hello from parallel-loop-kata-1!
+INFO       2025-12-16 12:38:25 root                           logger                         init_logger                          23  : Init logger
+DEBUG      2025-12-16 12:38:25 settings.config                config                         print_config_job                     49  : {'log': {'console_format': '%(levelname) -10s | %(asctime)s | %(message)s',
+DEBUG      2025-12-16 12:38:25 settings.config                config                         print_config_job                     49  :          'file_format': '%(levelname) -10s %(asctime)s %(name) -30s %(module) '
+DEBUG      2025-12-16 12:38:25 settings.config                config                         print_config_job                     49  :                         '-30s %(funcName) -35s %(lineno) -5d: %(message)s',
+DEBUG      2025-12-16 12:38:25 settings.config                config                         print_config_job                     49  :          'logger_config_path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/config/logger_config.yaml'),
+DEBUG      2025-12-16 12:38:25 settings.config                config                         print_config_job                     49  :          'path': PosixPath('logs')}}
+INFO       2025-12-16 12:38:25 __main__                       app                            main                                 9   : Hello from parallel-loop-kata-1!
+INFO       2025-12-16 13:11:13 root                           logger                         init_logger                          23  : Init logger
+DEBUG      2025-12-16 13:11:13 settings.config                config                         print_config_job                     49  : {'log': {'console_format': '%(levelname) -10s | %(asctime)s | %(message)s',
+DEBUG      2025-12-16 13:11:13 settings.config                config                         print_config_job                     49  :          'file_format': '%(levelname) -10s %(asctime)s %(name) -30s %(module) '
+DEBUG      2025-12-16 13:11:13 settings.config                config                         print_config_job                     49  :                         '-30s %(funcName) -35s %(lineno) -5d: %(message)s',
+DEBUG      2025-12-16 13:11:13 settings.config                config                         print_config_job                     49  :          'logger_config_path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/config/logger_config.yaml'),
+DEBUG      2025-12-16 13:11:13 settings.config                config                         print_config_job                     49  :          'path': PosixPath('logs')}}
+DEBUG      2025-12-16 13:11:13 asyncio                        selector_events                __init__                             64  : Using selector: EpollSelector
+INFO       2025-12-16 13:11:13 __main__                       app                            run                                  21  : Hello from parallel-loop-kata-1!
+DEBUG      2025-12-16 13:11:13 application.process.dummy_process dummy_process                  __init__                             15  : Init DummyProcess-1
+INFO       2025-12-16 13:11:13 DummyProcessChecker            base_process                   start                                75  : Starting process [32m'DummyProcess-1'[0m
+ERROR      2025-12-16 13:11:13 DummyProcessChecker            base_process                   start                                87  : Caught exception AttributeError("'AnsiFore' object has no attribute 'BEIGE'") while starting process [32mDummyProcess-1[0m failed.
+Traceback (most recent call last):
+  File "/home/arch/scripts/parallel_loop_kata_1/app/application/process/base_process.py", line 83, in start
+    f" [{Fore.BEIGE}{self.process_instance.pid}{Style.RESET_ALL}]"
+         ^^^^^^^^^^
+AttributeError: 'AnsiFore' object has no attribute 'BEIGE'
+INFO       2025-12-16 13:11:13 __main__                       app                            main                                 45  : Event loop closed.
+INFO       2025-12-16 13:12:46 root                           logger                         init_logger                          23  : Init logger
+DEBUG      2025-12-16 13:12:46 settings.config                config                         print_config_job                     49  : {'log': {'console_format': '%(levelname) -10s | %(asctime)s | %(message)s',
+DEBUG      2025-12-16 13:12:46 settings.config                config                         print_config_job                     49  :          'file_format': '%(levelname) -10s %(asctime)s %(name) -30s %(module) '
+DEBUG      2025-12-16 13:12:46 settings.config                config                         print_config_job                     49  :                         '-30s %(funcName) -35s %(lineno) -5d: %(message)s',
+DEBUG      2025-12-16 13:12:46 settings.config                config                         print_config_job                     49  :          'logger_config_path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/config/logger_config.yaml'),
+DEBUG      2025-12-16 13:12:46 settings.config                config                         print_config_job                     49  :          'path': PosixPath('logs')}}
+DEBUG      2025-12-16 13:12:46 asyncio                        selector_events                __init__                             64  : Using selector: EpollSelector
+INFO       2025-12-16 13:12:46 __main__                       app                            run                                  23  : Hello from parallel-loop-kata-1!
+DEBUG      2025-12-16 13:12:46 application.process.dummy_process dummy_process                  __init__                             15  : Init DummyProcess-1
+INFO       2025-12-16 13:12:46 DummyProcessChecker            base_process                   start                                75  : Starting process [32m'DummyProcess-1'[0m
+ERROR      2025-12-16 13:12:46 DummyProcessChecker            base_process                   start                                87  : Caught exception AttributeError("'AnsiFore' object has no attribute 'BEIGE'") while starting process [32mDummyProcess-1[0m failed.
+Traceback (most recent call last):
+  File "/home/arch/scripts/parallel_loop_kata_1/app/application/process/base_process.py", line 83, in start
+    f" [{Fore.BEIGE}{self.process_instance.pid}{Style.RESET_ALL}]"
+         ^^^^^^^^^^
+AttributeError: 'AnsiFore' object has no attribute 'BEIGE'
+INFO       2025-12-16 13:12:46 __main__                       app                            main                                 47  : Event loop closed.
+INFO       2025-12-16 13:14:04 root                           logger                         init_logger                          23  : Init logger
+DEBUG      2025-12-16 13:14:04 settings.config                config                         print_config_job                     49  : {'log': {'console_format': '%(levelname) -10s | %(asctime)s | %(message)s',
+DEBUG      2025-12-16 13:14:04 settings.config                config                         print_config_job                     49  :          'file_format': '%(levelname) -10s %(asctime)s %(name) -30s %(module) '
+DEBUG      2025-12-16 13:14:04 settings.config                config                         print_config_job                     49  :                         '-30s %(funcName) -35s %(lineno) -5d: %(message)s',
+DEBUG      2025-12-16 13:14:04 settings.config                config                         print_config_job                     49  :          'logger_config_path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/config/logger_config.yaml'),
+DEBUG      2025-12-16 13:14:04 settings.config                config                         print_config_job                     49  :          'path': PosixPath('logs')}}
+DEBUG      2025-12-16 13:14:04 asyncio                        selector_events                __init__                             64  : Using selector: EpollSelector
+INFO       2025-12-16 13:14:04 __main__                       app                            run                                  23  : Hello from parallel-loop-kata-1!
+DEBUG      2025-12-16 13:14:04 application.process.dummy_process dummy_process                  __init__                             15  : Init DummyProcess-1
+INFO       2025-12-16 13:14:04 DummyProcessChecker            base_process                   start                                75  : Starting process [32m'DummyProcess-1'[0m
+INFO       2025-12-16 13:14:04 DummyProcessChecker            base_process                   start                                80  : Started process [32m'DummyProcess-1'[0m [[36m575364[0m]
+INFO       2025-12-16 13:14:17 __main__                       app                            handle_signal                        17  : Получен сигнал SIGINT, завершаем работу...
+INFO       2025-12-16 13:14:17 __main__                       app                            handle_signal                        19  : Signal received, shutting down...
+WARNING    2025-12-16 13:14:17 DummyProcessChecker            base_process                   stop                                 95  : Stop process [32mDummyProcess-1[0m [[36m575364[0m]
+INFO       2025-12-16 13:14:17 DummyProcessChecker            base_process                   stop                                 112 : Process [32mDummyProcess-1[0m [[36m575364[0m] gracefully stopped with code 1
+INFO       2025-12-16 13:14:17 __main__                       app                            main                                 47  : Event loop closed.
+INFO       2025-12-16 13:14:18 root                           logger                         init_logger                          23  : Init logger
+DEBUG      2025-12-16 13:14:18 settings.config                config                         print_config_job                     49  : {'log': {'console_format': '%(levelname) -10s | %(asctime)s | %(message)s',
+DEBUG      2025-12-16 13:14:18 settings.config                config                         print_config_job                     49  :          'file_format': '%(levelname) -10s %(asctime)s %(name) -30s %(module) '
+DEBUG      2025-12-16 13:14:18 settings.config                config                         print_config_job                     49  :                         '-30s %(funcName) -35s %(lineno) -5d: %(message)s',
+DEBUG      2025-12-16 13:14:18 settings.config                config                         print_config_job                     49  :          'logger_config_path': PosixPath('/home/arch/scripts/parallel_loop_kata_1/config/logger_config.yaml'),
+DEBUG      2025-12-16 13:14:18 settings.config                config                         print_config_job                     49  :          'path': PosixPath('logs')}}
+DEBUG      2025-12-16 13:14:18 asyncio                        selector_events                __init__                             64  : Using selector: EpollSelector
+INFO       2025-12-16 13:14:18 __main__                       app                            run                                  23  : Hello from parallel-loop-kata-1!
+DEBUG      2025-12-16 13:14:18 application.process.dummy_process dummy_process                  __init__                             15  : Init DummyProcess-1
+INFO       2025-12-16 13:14:18 DummyProcessChecker            base_process                   start                                75  : Starting process [32m'DummyProcess-1'[0m
+INFO       2025-12-16 13:14:18 DummyProcessChecker            base_process                   start                                80  : Started process [32m'DummyProcess-1'[0m [[36m575406[0m]
+DEBUG      2025-12-16 13:14:18 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:19 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:20 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:21 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:22 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:23 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:24 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:25 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:26 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:27 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:28 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:29 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:30 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:31 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:32 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:33 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:34 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:35 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:36 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:37 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:38 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:39 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:40 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:41 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:42 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:43 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:44 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:45 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:46 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:47 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:48 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:49 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:50 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:51 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:52 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:53 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:54 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:55 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:56 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:57 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:58 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:14:59 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:00 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:01 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:02 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:03 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:04 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:05 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:06 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:07 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:08 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:09 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:10 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:11 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:12 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:13 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:14 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:15 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:16 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:17 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:18 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:19 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:20 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:21 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:22 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:23 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:24 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:25 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:26 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:27 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:28 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:29 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:30 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:31 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:32 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:33 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:34 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:35 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:36 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:37 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:38 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:39 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:40 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:41 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:42 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:43 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:44 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:45 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:46 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:47 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:48 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:49 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:50 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:51 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:52 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:53 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:54 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:55 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:56 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:57 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:58 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:15:59 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:00 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:01 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:02 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:03 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:04 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:05 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:06 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:07 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:08 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:09 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:10 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:11 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:12 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:13 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:14 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:15 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:16 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:17 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:18 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:19 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:20 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:21 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:22 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:23 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:24 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:25 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:26 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:27 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:28 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:29 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:30 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:31 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:32 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:33 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:34 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:35 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:36 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:37 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:38 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:39 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:40 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:41 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:42 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:43 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:44 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:45 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:46 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:47 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:48 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:49 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:50 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:51 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:52 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:53 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:54 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:55 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:56 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:57 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:58 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:16:59 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:00 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:01 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:02 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:03 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:04 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:05 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:06 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:07 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:08 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:09 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:10 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:11 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:12 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:13 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:14 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:15 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:16 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:17 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:18 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:19 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:20 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:21 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:22 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:23 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:24 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:25 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:26 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:27 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:28 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:29 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:30 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:31 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:32 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:33 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:34 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:35 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:36 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:37 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:38 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:39 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:40 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:41 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:42 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:43 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:44 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:45 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:46 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:47 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:48 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:49 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+DEBUG      2025-12-16 13:17:50 application.process.dummy_process dummy_process                  run                                  21  : Running process DummyProcess-1 [[36m575406[0m]
+INFO       2025-12-16 13:17:50 __main__                       app                            handle_signal                        17  : Получен сигнал SIGINT, завершаем работу...
+INFO       2025-12-16 13:17:50 __main__                       app                            handle_signal                        19  : Signal received, shutting down...
+WARNING    2025-12-16 13:17:50 DummyProcessChecker            base_process                   stop                                 95  : Stop process [32mDummyProcess-1[0m [[36m575406[0m]
+INFO       2025-12-16 13:17:50 DummyProcessChecker            base_process                   stop                                 112 : Process [32mDummyProcess-1[0m [[36m575406[0m] gracefully stopped with code 0
+INFO       2025-12-16 13:17:50 __main__                       app                            main                                 47  : Event loop closed.
